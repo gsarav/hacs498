@@ -19,6 +19,10 @@ Training was slow on Colab, so we limited how much training we did.
 The reference models trained on fewer images than the target (500 vs. 1,500).
 Only one object per image (the largest) is scored.
 
+Time commitment:
+10 minutes used prerun weights and values
+5+ hours running from scratch.
+
 Contributions: 
 
 References : 
