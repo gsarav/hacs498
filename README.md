@@ -21,7 +21,8 @@ Only one object per image (the largest) is scored.
 
 Time commitment:
 
-10 minutes used prerun weights and values
+10 minutes using pre-run weights and values
+
 5+ hours running from scratch.
 
 Contributions: 
