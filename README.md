@@ -25,9 +25,11 @@ Time commitment:
 
 5+ hours running from scratch.
 
-Contributions: 
+Contributions: Gitika Saravanan, Sarah Bamba, Sarah Bransky
 
 References : 
+HACS498 Lab 1: Membership Inference.
+Member Inference Attacks From First Principles” paper by Carlini et al.
 
-License : 
+
 
