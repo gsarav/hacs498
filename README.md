@@ -28,7 +28,9 @@ Time commitment:
 Contributions: Gitika Saravanan, Sarah Bamba, Sarah Bransky
 
 References : 
+
 HACS498 Lab 1: Membership Inference.
+
 Member Inference Attacks From First Principles” paper by Carlini et al.
 
 
